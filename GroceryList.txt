@@ -1,0 +1,441 @@
+namespace WinFormsApp1
+{
+    partial class GroceryList
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(GroceryList));
+            panel2 = new Panel();
+            label1 = new Label();
+            label2 = new Label();
+            label3 = new Label();
+            label4 = new Label();
+            label5 = new Label();
+            label6 = new Label();
+            label7 = new Label();
+            label8 = new Label();
+            label9 = new Label();
+            panel1 = new Panel();
+            label15 = new Label();
+            label17 = new Label();
+            checkBox1 = new CheckBox();
+            Banana = new CheckBox();
+            checkBox2 = new CheckBox();
+            checkBox3 = new CheckBox();
+            checkBox4 = new CheckBox();
+            checkBox5 = new CheckBox();
+            checkBox6 = new CheckBox();
+            panel3 = new Panel();
+            label10 = new Label();
+            textBox1 = new TextBox();
+            label11 = new Label();
+            label12 = new Label();
+            textBox2 = new TextBox();
+            label13 = new Label();
+            textBox3 = new TextBox();
+            button1 = new Button();
+            button2 = new Button();
+            panel2.SuspendLayout();
+            panel1.SuspendLayout();
+            panel3.SuspendLayout();
+            SuspendLayout();
+            // 
+            // panel2
+            // 
+            panel2.BackColor = Color.Ivory;
+            panel2.BackgroundImageLayout = ImageLayout.Center;
+            panel2.Controls.Add(label8);
+            panel2.Controls.Add(label7);
+            panel2.Controls.Add(label6);
+            panel2.Controls.Add(label5);
+            panel2.Controls.Add(label4);
+            panel2.Controls.Add(label3);
+            panel2.Controls.Add(label2);
+            panel2.Controls.Add(label1);
+            panel2.Location = new Point(-1, 87);
+            panel2.Name = "panel2";
+            panel2.Size = new Size(240, 397);
+            panel2.TabIndex = 0;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Verdana", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.Location = new Point(18, 17);
+            label1.Name = "label1";
+            label1.Size = new Size(161, 20);
+            label1.TabIndex = 0;
+            label1.Text = "Your Categories";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Verdana", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label2.Location = new Point(40, 60);
+            label2.Name = "label2";
+            label2.Size = new Size(61, 18);
+            label2.TabIndex = 1;
+            label2.Text = "Snacks";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Verdana", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label3.Location = new Point(40, 95);
+            label3.Name = "label3";
+            label3.Size = new Size(67, 18);
+            label3.TabIndex = 2;
+            label3.Text = "Hygiene";
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Font = new Font("Verdana", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label4.Location = new Point(40, 133);
+            label4.Name = "label4";
+            label4.Size = new Size(68, 18);
+            label4.TabIndex = 3;
+            label4.Text = "Produce";
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.Font = new Font("Verdana", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label5.Location = new Point(40, 169);
+            label5.Name = "label5";
+            label5.Size = new Size(60, 18);
+            label5.TabIndex = 4;
+            label5.Text = "Bakery";
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Font = new Font("Verdana", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label6.Location = new Point(40, 207);
+            label6.Name = "label6";
+            label6.Size = new Size(55, 18);
+            label6.TabIndex = 5;
+            label6.Text = "Health";
+            // 
+            // label7
+            // 
+            label7.AutoSize = true;
+            label7.Font = new Font("Verdana", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label7.Location = new Point(40, 246);
+            label7.Name = "label7";
+            label7.Size = new Size(107, 18);
+            label7.TabIndex = 6;
+            label7.Text = "Home Goods";
+            // 
+            // label8
+            // 
+            label8.AutoSize = true;
+            label8.Font = new Font("Verdana", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label8.Location = new Point(40, 284);
+            label8.Name = "label8";
+            label8.Size = new Size(55, 18);
+            label8.TabIndex = 7;
+            label8.Text = "Pastry";
+            // 
+            // label9
+            // 
+            label9.AutoSize = true;
+            label9.BackColor = Color.Transparent;
+            label9.Font = new Font("Verdana", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label9.Location = new Point(0, 24);
+            label9.Name = "label9";
+            label9.Size = new Size(264, 36);
+            label9.TabIndex = 1;
+            label9.Text = "Market Central";
+            // 
+            // panel1
+            // 
+            panel1.BackColor = Color.Ivory;
+            panel1.BackgroundImageLayout = ImageLayout.Center;
+            panel1.Controls.Add(checkBox6);
+            panel1.Controls.Add(checkBox5);
+            panel1.Controls.Add(checkBox4);
+            panel1.Controls.Add(checkBox3);
+            panel1.Controls.Add(checkBox2);
+            panel1.Controls.Add(Banana);
+            panel1.Controls.Add(checkBox1);
+            panel1.Controls.Add(label15);
+            panel1.Controls.Add(label17);
+            panel1.Location = new Point(265, 18);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(351, 466);
+            panel1.TabIndex = 2;
+            // 
+            // label15
+            // 
+            label15.AutoSize = true;
+            label15.Font = new Font("Verdana", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label15.Location = new Point(40, 95);
+            label15.Name = "label15";
+            label15.Size = new Size(0, 18);
+            label15.TabIndex = 2;
+            // 
+            // label17
+            // 
+            label17.AutoSize = true;
+            label17.Font = new Font("Verdana", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label17.Location = new Point(23, 23);
+            label17.Name = "label17";
+            label17.Size = new Size(203, 34);
+            label17.TabIndex = 0;
+            label17.Text = "Current List";
+            // 
+            // checkBox1
+            // 
+            checkBox1.AutoSize = true;
+            checkBox1.Location = new Point(58, 83);
+            checkBox1.Name = "checkBox1";
+            checkBox1.Size = new Size(82, 24);
+            checkBox1.TabIndex = 8;
+            checkBox1.Text = "Tomato";
+            checkBox1.UseVisualStyleBackColor = true;
+            // 
+            // Banana
+            // 
+            Banana.AutoSize = true;
+            Banana.Location = new Point(58, 121);
+            Banana.Name = "Banana";
+            Banana.Size = new Size(80, 24);
+            Banana.TabIndex = 9;
+            Banana.Text = "Banana";
+            Banana.UseVisualStyleBackColor = true;
+            // 
+            // checkBox2
+            // 
+            checkBox2.AutoSize = true;
+            checkBox2.Location = new Point(58, 160);
+            checkBox2.Name = "checkBox2";
+            checkBox2.Size = new Size(70, 24);
+            checkBox2.TabIndex = 10;
+            checkBox2.Text = "Bread";
+            checkBox2.UseVisualStyleBackColor = true;
+            // 
+            // checkBox3
+            // 
+            checkBox3.AutoSize = true;
+            checkBox3.Location = new Point(58, 196);
+            checkBox3.Name = "checkBox3";
+            checkBox3.Size = new Size(71, 24);
+            checkBox3.TabIndex = 11;
+            checkBox3.Text = "Tissue";
+            checkBox3.UseVisualStyleBackColor = true;
+            // 
+            // checkBox4
+            // 
+            checkBox4.AutoSize = true;
+            checkBox4.Location = new Point(58, 234);
+            checkBox4.Name = "checkBox4";
+            checkBox4.Size = new Size(71, 24);
+            checkBox4.TabIndex = 12;
+            checkBox4.Text = "Apple";
+            checkBox4.UseVisualStyleBackColor = true;
+            // 
+            // checkBox5
+            // 
+            checkBox5.AutoSize = true;
+            checkBox5.Location = new Point(58, 271);
+            checkBox5.Name = "checkBox5";
+            checkBox5.Size = new Size(82, 24);
+            checkBox5.TabIndex = 13;
+            checkBox5.Text = "Alcohol";
+            checkBox5.UseVisualStyleBackColor = true;
+            // 
+            // checkBox6
+            // 
+            checkBox6.AutoSize = true;
+            checkBox6.Location = new Point(58, 311);
+            checkBox6.Name = "checkBox6";
+            checkBox6.Size = new Size(71, 24);
+            checkBox6.TabIndex = 14;
+            checkBox6.Text = "Tissue";
+            checkBox6.UseVisualStyleBackColor = true;
+            // 
+            // panel3
+            // 
+            panel3.BackColor = Color.Ivory;
+            panel3.Controls.Add(button2);
+            panel3.Controls.Add(button1);
+            panel3.Controls.Add(label13);
+            panel3.Controls.Add(textBox3);
+            panel3.Controls.Add(label12);
+            panel3.Controls.Add(textBox2);
+            panel3.Controls.Add(label11);
+            panel3.Controls.Add(textBox1);
+            panel3.Controls.Add(label10);
+            panel3.Location = new Point(652, 18);
+            panel3.Name = "panel3";
+            panel3.Size = new Size(293, 466);
+            panel3.TabIndex = 3;
+            // 
+            // label10
+            // 
+            label10.AutoSize = true;
+            label10.Font = new Font("Verdana", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label10.Location = new Point(33, 24);
+            label10.Name = "label10";
+            label10.Size = new Size(181, 34);
+            label10.TabIndex = 15;
+            label10.Text = "Add Items";
+            // 
+            // textBox1
+            // 
+            textBox1.BorderStyle = BorderStyle.FixedSingle;
+            textBox1.Location = new Point(33, 108);
+            textBox1.Multiline = true;
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(219, 37);
+            textBox1.TabIndex = 16;
+            // 
+            // label11
+            // 
+            label11.AutoSize = true;
+            label11.Font = new Font("Verdana", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label11.Location = new Point(33, 83);
+            label11.Name = "label11";
+            label11.Size = new Size(102, 18);
+            label11.TabIndex = 17;
+            label11.Text = "Item Name";
+            // 
+            // label12
+            // 
+            label12.AutoSize = true;
+            label12.Font = new Font("Verdana", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label12.Location = new Point(33, 166);
+            label12.Name = "label12";
+            label12.Size = new Size(79, 18);
+            label12.TabIndex = 19;
+            label12.Text = "Quantity";
+            // 
+            // textBox2
+            // 
+            textBox2.BorderStyle = BorderStyle.FixedSingle;
+            textBox2.Location = new Point(33, 191);
+            textBox2.Multiline = true;
+            textBox2.Name = "textBox2";
+            textBox2.Size = new Size(219, 37);
+            textBox2.TabIndex = 18;
+            // 
+            // label13
+            // 
+            label13.AutoSize = true;
+            label13.Font = new Font("Verdana", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label13.Location = new Point(33, 251);
+            label13.Name = "label13";
+            label13.Size = new Size(83, 18);
+            label13.TabIndex = 21;
+            label13.Text = "Category";
+            // 
+            // textBox3
+            // 
+            textBox3.BorderStyle = BorderStyle.FixedSingle;
+            textBox3.Location = new Point(33, 276);
+            textBox3.Multiline = true;
+            textBox3.Name = "textBox3";
+            textBox3.Size = new Size(219, 37);
+            textBox3.TabIndex = 20;
+            // 
+            // button1
+            // 
+            button1.BackColor = Color.Yellow;
+            button1.Location = new Point(78, 334);
+            button1.Name = "button1";
+            button1.Size = new Size(146, 37);
+            button1.TabIndex = 22;
+            button1.Text = "Add";
+            button1.UseVisualStyleBackColor = false;
+            // 
+            // button2
+            // 
+            button2.BackColor = Color.Gold;
+            button2.Location = new Point(78, 388);
+            button2.Name = "button2";
+            button2.Size = new Size(146, 37);
+            button2.TabIndex = 23;
+            button2.Text = "Remove an Item";
+            button2.UseVisualStyleBackColor = false;
+            // 
+            // GroceryList
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
+            BackgroundImageLayout = ImageLayout.Stretch;
+            ClientSize = new Size(976, 496);
+            Controls.Add(panel3);
+            Controls.Add(panel1);
+            Controls.Add(panel2);
+            Controls.Add(label9);
+            Name = "GroceryList";
+            Text = "Grocery List";
+            panel2.ResumeLayout(false);
+            panel2.PerformLayout();
+            panel1.ResumeLayout(false);
+            panel1.PerformLayout();
+            panel3.ResumeLayout(false);
+            panel3.PerformLayout();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+        private Panel panel2;
+        private Label label1;
+        private Label label2;
+        private Label label6;
+        private Label label5;
+        private Label label4;
+        private Label label3;
+        private Label label9;
+        private Label label8;
+        private Label label7;
+        private Panel panel1;
+        private Label label15;
+        private Label label17;
+        private CheckBox checkBox6;
+        private CheckBox checkBox5;
+        private CheckBox checkBox4;
+        private CheckBox checkBox3;
+        private CheckBox checkBox2;
+        private CheckBox Banana;
+        private CheckBox checkBox1;
+        private Panel panel3;
+        private Label label12;
+        private TextBox textBox2;
+        private Label label11;
+        private TextBox textBox1;
+        private Label label10;
+        private Label label13;
+        private TextBox textBox3;
+        private Button button2;
+        private Button button1;
+    }
+}
